@@ -4286,6 +4286,113 @@
     text-align: left;
   }
   .help-key-strip b { color: #fde68a; }
+
+  /* === iPhone SE など小型・低背スマホ向け見切れ防止チューニング === */
+  .mission-gate {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 44 !important;
+    padding: 12px !important;
+  }
+  .mission-gate-card {
+    max-height: 92dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .mission-gate-card > * {
+    width: 100%;
+  }
+  .mg-photo-wrap {
+    max-height: min(168px, 30dvh);
+  }
+  .turn-gate {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 43 !important;
+    padding: 10px !important;
+  }
+  .turn-card {
+    max-height: 92dvh;
+    overflow: hidden;
+  }
+  .exposure-overlay {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 45 !important;
+    padding: 10px !important;
+  }
+  .exposure-card {
+    max-height: 92dvh;
+    overflow: hidden;
+  }
+  @media (max-height: 700px) {
+    .mission-gate-card {
+      padding: 9px 11px 10px;
+    }
+    .mg-kicker {
+      font-size: 12px;
+      padding: 4px 8px;
+      margin-bottom: 6px;
+    }
+    .mg-photo-wrap {
+      max-height: min(132px, 24dvh);
+      margin: 4px 0 6px;
+    }
+    .mg-title {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+    .mg-sub {
+      font-size: 11.5px;
+      padding: 6px 8px;
+      margin-bottom: 8px;
+    }
+    .mg-btn {
+      padding: 9px 12px;
+      font-size: 13.5px;
+    }
+  }
+  @media (max-width: 430px) {
+    .hud-gauges {
+      gap: 4px !important;
+    }
+    .gauge-item {
+      padding: 3px 5px !important;
+      min-width: 0 !important;
+    }
+    .gauge-head {
+      font-size: 8.5px !important;
+      gap: 2px !important;
+    }
+    .gauge-val {
+      font-size: 8.5px !important;
+      white-space: nowrap;
+    }
+    .susp-stage-chip {
+      font-size: 7.5px !important;
+      padding: 1px 3px !important;
+    }
+    .hud-utils {
+      gap: 3px !important;
+    }
+    .util-btn {
+      padding: 4px 5px !important;
+      font-size: 9.5px !important;
+      gap: 2px !important;
+    }
+    .util-btn.time-btn {
+      padding: 4px 5px !important;
+      font-size: 9.5px !important;
+    }
+    .util-btn.help-btn {
+      width: 24px !important;
+      height: 24px !important;
+      padding: 0 !important;
+      justify-content: center;
+    }
+  }
 </style>
 </head>
 <body>
